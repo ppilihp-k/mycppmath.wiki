@@ -1,6 +1,5 @@
 # Der Schnitt zweier Dreiecke besteht aus 3 Elementen. 
-## 1. Teste, ob sich die Dreiecke schneiden können.
-## Schneide zwei die jeweiligen Dreiecke umgebene Kugeln.
+## 1. Teste, ob sich die Dreiecke schneiden können. Schneide zwei die jeweiligen Dreiecke umgebene Kugeln.
 ![](IMAG1799.jpg)
 ## 2. Teste, ob sich die Ebenen schneiden, die durch die Dreiecke aufgespannt werden.
 ![](IMAG1802.jpg)
