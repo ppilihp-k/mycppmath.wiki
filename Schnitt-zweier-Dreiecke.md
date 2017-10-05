@@ -9,4 +9,7 @@ Schneiden sich die Kugeln, so kann es sein, dass sich die Dreiecke schneiden, si
 ![](IMAG1805.jpg)
 Im letzten Schritt ist immer noch nicht klar, ob sich die Dreiecke denn nun wirklich schneiden. Jetzt werden die Schnittpunkte der durch die Kanten der Dreiecke dargestellten Strecken mit der jeweils anderen Ebene berechnet.
 Zu guter Letzt muss getestet werden, ob die Schnittpunkte innerhalb eines Dreiecks liegen. Hier kann es 0,1,2,3 oder gar 4 Schnittpunkte geben. 
+
+***
+Hier ist ein simples Ablaufdiagramm für das Verfahren:
 ![](ablaufdiagramm_schnitt_dreiecke.png)
