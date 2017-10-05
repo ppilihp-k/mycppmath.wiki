@@ -8,8 +8,7 @@ Schneiden sich die Kugeln, so kann es sein, dass sich die Dreiecke schneiden, si
 ## 3. Wenn sich die Ebenen schneiden, so schneide die betroffenen Strecken (Kanten der Dreiecke) mit den Ebenen, um die  Schnittpunkte zu erhalten und teste, ob diese im jeweils anderen Dreieck liegen.
 ![](IMAG1805.jpg)
 Im letzten Schritt ist immer noch nicht klar, ob sich die Dreiecke denn nun wirklich schneiden. Jetzt werden die Schnittpunkte der durch die Kanten der Dreiecke dargestellten Strecken mit der jeweils anderen Ebene berechnet.
-Zu guter Letzt muss getestet werden, ob die Schnittpunkte innerhalb eines Dreiecks liegen. Hier kann es 0,1 oder 2 Schnittpunkte geben. 
-
+Zu guter Letzt muss getestet werden, ob die Schnittpunkte innerhalb eines Dreiecks liegen. Es entsteht dann eine Schnittstrecke.
 ***
 Hier ist ein simples Ablaufdiagramm für das Verfahren:
 ![](ablaufdiagramm_schnitt_dreiecke.png)
